@@ -1,0 +1,188 @@
+body {
+  font-family: "Montserrat", sans-serif;
+}
+
+#title {
+  background-color: #ff3c68;
+  color: #fff;
+  padding: 3% 15% 7%;
+  overflow: hidden;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+.navbar {
+  padding-bottom: 4.5rem;
+}
+
+.navbar-brand {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.nav-item {
+  padding: 0 18px;
+}
+
+.nav-link {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.navbar-brand, .nav-link, .navbar-toggler {
+  color: white;
+}
+
+.navbar-toggler-icon {
+  filter: brightness(0) invert(1);
+}
+
+.navbar-brand:hover, .nav-link:hover {
+  color: #212529;
+}
+
+.download-button {
+  margin: 5% 3% 0 5%;
+}
+
+.title-image {
+  width: 60%;
+  transform: rotate(25deg);
+  margin-bottom: -70%;
+}
+
+@media (max-width: 991px) {
+  #title {
+    text-align: center;
+    padding: 3% 5% 0;
+  }
+
+  .navbar {
+    padding-bottom: 2rem;
+  }
+
+  h1 {
+    font-size: 2.2rem;
+  }
+
+  .title-image {
+    width: 45%;
+    margin: 15% 0 -25%;
+  }
+}
+
+h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+p {
+  color: #777;
+}
+
+#features, #pricing, #cta, #footer {
+  text-align: center;
+  padding: 7% 15%;
+}
+
+.feature {
+  padding: 4%;
+}
+
+.feature i {
+  color: #ef8172;
+  margin-bottom: 1rem;
+}
+
+#testimonials, #press {
+  text-align: center;
+  background-color: #ef8172;
+  color: white;
+}
+
+.carousel-item {
+  padding: 7% 15%;
+}
+
+.testimonial-image {
+  width: 10%;
+  border-radius: 50%;
+  margin: 20px;
+}
+
+#press {
+  padding-bottom: 3%;
+}
+
+.press-logo {
+  width: 15%;
+  margin: 20px 20px 50px;
+}
+
+#pricing {
+  padding: 7%;
+}
+
+.card-deck {
+  margin-top: 2rem;
+}
+
+.card-header h3 {
+  margin: 0.5rem 0;
+}
+
+#cta {
+  background-color: #ff3c68;
+  color: white;
+}
+
+#cta h3 {
+  font-size: 3rem;
+  font-weight: 900;
+  line-height: 1.5;
+}
+
+#cta .download-button {
+  margin: 5% 1% 0;
+}
+
+#footer i {
+  margin: 20px 10px;
+}
+
+@media (max-width: 991px) {
+  h2, #cta h3 {
+    font-size: 2rem;
+  }
+
+  .testimonial-image {
+    width: 20%;
+  }
+
+  .press-logo {
+    width: 30%;
+    margin: 15px;
+  }
+}
+
+@media (max-width: 575px) {
+  #testimonials h2 {
+    font-size: 1.4rem;
+  }
+
+  .testimonial-image {
+    display: block;
+    margin: 20px auto;
+  }
+}
