@@ -1,0 +1,11 @@
+{
+  "name": "lab-10-timer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node timer.js"
+  },
+  "dependencies": {
+    "ms": "2.1.3"
+  }
+}
